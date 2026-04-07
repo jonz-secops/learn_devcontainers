@@ -1,0 +1,14 @@
+{
+  "id": "common-cli",
+  "version": "1.0.0",
+  "name": "Common CLI",
+  "description": "Installs common CLI tools for development containers.",
+  "documentationURL": "https://containers.dev",
+  "options": {
+    "installZsh": {
+      "type": "boolean",
+      "default": false,
+      "description": "Install zsh in addition to the default shell."
+    }
+  }
+}
